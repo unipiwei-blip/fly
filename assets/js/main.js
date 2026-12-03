@@ -55,3 +55,60 @@
     history.replaceState(null, '', clean + location.search + location.hash);
   }
 })();
+
+/* 资讯列表：每行三张、每页三行，客户端翻页（全部条目仍保留在 HTML 中供抓取） */
+(function () {
+  'use strict';
+  var grids = document.querySelectorAll('.inews-grid[data-paginate]');
+  if (!grids.length) return;
+
+  grids.forEach(function (grid) {
+    var items = Array.prototype.slice.call(grid.querySelectorAll('.inews-item'));
+    if (!items.length) return;
+    var size = parseInt(grid.getAttribute('data-page-size'), 10) || 9;
+    var pages = Math.ceil(items.length / size);
+
+    var pager = document.createElement('nav');
+    pager.className = 'pager';
+    pager.setAttribute('aria-label', '列表分页');
+    grid.parentNode.insertBefore(pager, grid.nextSibling);
+
+    var summary = document.querySelector('[data-list-summary]');
+    if (summary) summary.textContent = '共 ' + items.length + ' 条，按发布时间排序，每页 ' + size + ' 条。';
+
+    function currentPage() {
+      var p = parseInt(new URLSearchParams(location.search).get('p'), 10);
+      return p >= 1 && p <= pages ? p : 1;
+    }
+
+    function render(page) {
+      items.forEach(function (el, i) { el.hidden = (i < (page - 1) * size || i >= page * size); });
+      pager.innerHTML = '';
+      var buttons = [];
+      buttons.push({ label: '上一页', page: page - 1, disabled: page <= 1 });
+      for (var i = 1; i <= pages; i++) buttons.push({ label: String(i), page: i, current: i === page });
+      buttons.push({ label: '下一页', page: page + 1, disabled: page >= pages });
+
+      buttons.forEach(function (cfg) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'pager__btn' + (cfg.current ? ' is-current' : '');
+        btn.textContent = cfg.label;
+        if (cfg.disabled) btn.disabled = true;
+        if (cfg.current) btn.setAttribute('aria-current', 'page');
+        btn.addEventListener('click', function () {
+          if (cfg.disabled || cfg.page === page) return;
+          var params = new URLSearchParams(location.search);
+          params.set('p', String(cfg.page));
+          history.replaceState(null, '', location.pathname + '?' + params.toString() + location.hash);
+          render(cfg.page);
+          var head = document.querySelector('.section-head');
+          if (head && head.scrollIntoView) head.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        pager.appendChild(btn);
+      });
+    }
+
+    render(currentPage());
+  });
+})();

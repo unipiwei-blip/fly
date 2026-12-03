@@ -10,7 +10,7 @@
 
 ## 语言版本
 
-- zh-CN：简体中文，站点根目录，https://fly.baydea.com/ ，共 36 个公开页面（另有 404 页不参与索引）。
+- zh-CN：简体中文，站点根目录，https://fly.baydea.com/ ，共 40 个公开页面（另有 404 页不参与索引）。
 - x-default：与 zh-CN 相同，作为未指定语言时的默认版本。
 
 ## 核心页面导航（附一句话价值）
@@ -42,6 +42,14 @@
 
 ## 资讯文章（按时间倒序）
 
+- [低空技术与电子信息类专业建设研讨会在澳门举行](https://fly.baydea.com/article-macao-2026.html) — 2026-11-27，共同体指导，研讨专业建设标准与分层人才培养。
+- [马来西亚南方大学学院到访｜共同体](https://fly.baydea.com/article-malaysia-2026.html) — 2026-11-02，围绕课程共建、学分互认与师生交流交换意见。
+- [共同体走访广州城建职业学院｜共同体](https://fly.baydea.com/article-gzccc-2026.html) — 2026-09-18，围绕低空专业建设五大关键要素形成多项共识。
+- [共同体走进航天云网数据研究院｜共同体](https://fly.baydea.com/article-aerospace-2026.html) — 2026-04-21，围绕实训基地升级与共建产业学院达成意向。
+- [低空技术与电子信息类专业建设研讨会在澳门举行](https://fly.baydea.com/article-macao-2026.html) — 2026-11-27，共同体指导，研讨专业建设标准与分层人才培养。
+- [马来西亚南方大学学院到访｜共同体](https://fly.baydea.com/article-malaysia-2026.html) — 2026-11-02，围绕课程共建、学分互认与师生交流交换意见。
+- [共同体走访广州城建职业学院｜共同体](https://fly.baydea.com/article-gzccc-2026.html) — 2026-09-18，围绕低空专业建设五大关键要素形成多项共识。
+- [共同体走进航天云网数据研究院｜共同体](https://fly.baydea.com/article-aerospace-2026.html) — 2026-04-21，围绕实训基地升级与共建产业学院达成意向。
 - [走进美团无人机，共探低空人才培养新方向](https://fly.baydea.com/article-meituan-2026.html) — 2026-11-05，对接低空物流岗位需求与课程共建。
 - [共同体秘书处与院校开展专业建设座谈](https://fly.baydea.com/article-college-2026.html) — 2026-09-10，围绕实训基地、课程体系与师资建设形成共识。
 - [低空经济入校！共同体与广州新华学院共商五大合作构想](https://fly.baydea.com/article-xinhua-college.html) — 2026-09-08，提出方案共建、双师共育等五大合作方向。
