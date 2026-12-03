@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /assets/
+Disallow:
+
+User-agent: Baiduspider
+Allow: /assets/
+Disallow:
+
+User-agent: Googlebot
+Allow: /assets/
+Disallow:
+
+Host: https://fly.baydea.com
+Sitemap: https://fly.baydea.com/sitemap.xml
