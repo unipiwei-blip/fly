@@ -47,3 +47,11 @@
   var year = document.getElementById('footer-year');
   if (year) year.textContent = String(new Date().getFullYear());
 })();
+
+
+(function () {
+  if (location.pathname.replace(/\/$/, '') .endsWith('/index.html')) {
+    var clean = location.pathname.replace(/index\.html$/, '');
+    history.replaceState(null, '', clean + location.search + location.hash);
+  }
+})();

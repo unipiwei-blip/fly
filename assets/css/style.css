@@ -398,3 +398,16 @@ h1, h2, h3, h4 { line-height: 1.35; font-weight: 700; color: var(--navy-800); }
   .inews-item__cover { aspect-ratio: 16 / 9; }
   .inews-item__body { padding: 20px 18px 22px; }
 }
+
+
+/* ---------- SEO/GEO 补充：页脚二维码与 FAQ ---------- */
+.site-footer { padding: 26px 0 0; }
+.footer-grid { padding-bottom: 18px; }
+.footer-grid h4 { margin-bottom: 10px; }
+.site-footer ul li { margin-bottom: 4px; }
+.footer-bottom { padding: 10px 0; }
+.footer-qr { width: 76px; height: 76px; margin: 0 auto 10px; border-radius: 8px; background: #fff; padding: 3px; }
+.faq-list { max-width: 900px; margin: 0 auto; }
+.faq-item { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-md); padding: 18px 24px; margin-bottom: 14px; }
+.faq-item h3 { font-size: 17px; }
+.faq-item p { margin-top: 8px; font-size: 14.5px; color: var(--muted); text-indent: 2em; }

@@ -1,39 +1,291 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fly.baydea.com/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://fly.baydea.com/about.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fly.baydea.com/achievement.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-college-2026.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-conference-2025.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-council-2024.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-filing.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-fire-2025.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-founding.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-meeting-2025.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-meituan-2026.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-seminar-2024.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-seminar-2026.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-visit-2026.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/article-xinhua-college.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/construction.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/contact.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fly.baydea.com/cooperation.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/course.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/enterprise.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/gallery.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fly.baydea.com/history.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/industry-college.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/international-education.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/join.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/major.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/media.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/members.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/news.html</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fly.baydea.com/notice.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/organization.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/sitemap.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/standard.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/teacher.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/training.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://fly.baydea.com/visit.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://fly.baydea.com/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/about.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/achievement.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/achievement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/achievement.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-college-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-college-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-college-2026.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-conference-2025.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-conference-2025.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-conference-2025.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-council-2024.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-council-2024.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-council-2024.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-filing.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-filing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-filing.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-fire-2025.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-fire-2025.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-fire-2025.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-founding.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-founding.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-founding.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-meeting-2025.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-meeting-2025.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-meeting-2025.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-meituan-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-meituan-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-meituan-2026.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-seminar-2024.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-seminar-2024.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-seminar-2024.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-seminar-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-seminar-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-seminar-2026.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-visit-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-visit-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-visit-2026.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-xinhua-college.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-xinhua-college.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-xinhua-college.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/construction.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/construction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/construction.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/contact.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/cooperation.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/cooperation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/cooperation.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/course.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/course.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/enterprise.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/enterprise.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/enterprise.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/gallery.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/gallery.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/history.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/history.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/history.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/industry-college.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/industry-college.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/industry-college.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/international-education.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/international-education.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/international-education.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/join.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/join.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/join.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/major.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/major.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/major.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/media.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/media.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/media.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/members.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/members.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/members.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/news.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/news.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/news.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/notice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/notice.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/organization.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/organization.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/organization.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/sitemap.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/sitemap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/sitemap.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/standard.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/standard.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/standard.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/teacher.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/teacher.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/teacher.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/training.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/training.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/training.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/visit.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/visit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/visit.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
