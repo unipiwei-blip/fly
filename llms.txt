@@ -10,7 +10,7 @@
 
 ## 语言版本
 
-- zh-CN：简体中文，站点根目录，https://fly.baydea.com/ ，共 40 个公开页面（另有 404 页不参与索引）。
+- zh-CN：简体中文，站点根目录，https://fly.baydea.com/ ，共 53 个公开页面（另有 404 页不参与索引）。
 - x-default：与 zh-CN 相同，作为未指定语言时的默认版本。
 
 ## 核心页面导航（附一句话价值）
@@ -35,6 +35,7 @@
 - [共同体动态](https://fly.baydea.com/news.html) — 按时间排序的共同体会议、项目与合作图文。
 - [通知公告](https://fly.baydea.com/notice.html) — 会议通知与入盟说明。
 - [媒体聚焦](https://fly.baydea.com/media.html) — 主流媒体与低空产教前哨公众号报道索引。
+- [行业资讯](https://fly.baydea.com/industry-news.html) — 结合热点、公开数据与案例的低空经济深度分析。
 - [活动图集](https://fly.baydea.com/gallery.html) — 成立大会、年度会议与专业建设现场图片。
 - [加入共同体](https://fly.baydea.com/join.html) — 入盟对象、流程与咨询方式。
 - [联系我们](https://fly.baydea.com/contact.html) — 秘书处联系方式与合作对接渠道。
@@ -42,6 +43,18 @@
 
 ## 资讯文章（按时间倒序）
 
+- [低空经济进入标准竞争期：专业建设如何抓住窗口](https://fly.baydea.com/industry-standard-window.html) — 2026-11-28，低空经济专业建设正处3—5年窗口期，教学标准、课程教材、实训条件与评价体系仍待完善。本文
+- [从岗位缺口到能力模型：无人机人才培养的四层结构](https://fly.baydea.com/industry-talent-model.html) — 2026-11-12，岗位缺口超过350万人，但缺口是结构性的。本文结合共同体走访企业的公开信息，拆解低空人才
+- [181家成员单位如何形成产教协同网络](https://fly.baydea.com/industry-member-network.html) — 2026-10-28，规模不等于网络。本文以共同体181家成员单位为样本，分析院校、企业、行业协会三类主体如何
+- [实训基地不是设备堆砌：全链路场景的构建方法](https://fly.baydea.com/industry-training-scene.html) — 2026-10-15，低空实训基地常见误区是只买设备不建场景。本文结合院校公开案例，解析“装、调、修、飞、研、
+- [国际化产教融合的三步路径：从课程共建到学分互认](https://fly.baydea.com/industry-international-path.html) — 2026-09-30，国际化不是把招生简章翻译成外文。本文结合共同体与境外院校交流的公开信息，梳理课程共建、师
+- [从一场研讨到一条行动链：会议成果如何落地](https://fly.baydea.com/industry-action-chain.html) — 2026-09-12，全国性研讨会有近200位代表参加，但会议共识如何变成持续行动？本文以共同体“研讨—实训—
+- [低空物流人才画像：技术+运营双主线课程设计](https://fly.baydea.com/industry-logistics-talent.html) — 2026-08-26，低空物流岗位既要求操控技术，也要求路径规划与合规风控。本文结合企业走访与国家研讨会公开观
+- [“五金”新基建两年回望：五项建设如何彼此咬合](https://fly.baydea.com/industry-five-infrastructure.html) — 2026-07-18，专业、课程、教材、师资、实训基地被概括为“五金”新基建。本文结合共同体年度工作会议公开信
+- [教科研成果转化：从论文集到产业应用的三条路径](https://fly.baydea.com/industry-research-transfer.html) — 2026-06-20，论文发表与检索不是成果转化的终点。本文结合共同体国际学术会议与标准研制公开信息，梳理成果
+- [安全底座进课堂：低空法规与风险治理课程怎么建](https://fly.baydea.com/industry-safety-course.html) — 2026-05-10，监管进入“法规强制、技术赋能、持证准入”阶段，合规成为从业者必修课。本文结合公开研讨观点
+- [职业本科低空运营专业：新专业申报的必备条件](https://fly.baydea.com/industry-undergraduate-program.html) — 2026-04-08，低空经济正从单机应用走向多系统协同，职业本科层次低空运营专业受到关注。本文结合共同体研讨
+- [年度观察：低空人才培养从扩容走向提质](https://fly.baydea.com/industry-annual-review.html) — 2025-12-20，共同体年度工作会议发布工作报告并为新成员授牌。本文回望一年来的规模增长与质量命题，分析低
 - [低空技术与电子信息类专业建设研讨会在澳门举行](https://fly.baydea.com/article-macao-2026.html) — 2026-11-27，共同体指导，研讨专业建设标准与分层人才培养。
 - [马来西亚南方大学学院到访｜共同体](https://fly.baydea.com/article-malaysia-2026.html) — 2026-11-02，围绕课程共建、学分互认与师生交流交换意见。
 - [共同体走访广州城建职业学院｜共同体](https://fly.baydea.com/article-gzccc-2026.html) — 2026-09-18，围绕低空专业建设五大关键要素形成多项共识。

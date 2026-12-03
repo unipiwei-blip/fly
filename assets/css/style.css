@@ -318,6 +318,8 @@ h1, h2, h3, h4 { line-height: 1.35; font-weight: 700; color: var(--navy-800); }
 .error-box h2 { font-size: 26px; margin-top: 16px; }
 .error-box p { margin-top: 12px; color: var(--muted); }
 .error-box .btn { margin: 24px 8px 0; }
+.error-links { margin-top: 22px; font-size: 14px; text-align: center; }
+.error-links a { color: var(--blue-600); }
 .sitemap-group { margin-bottom: 34px; }
 .sitemap-group h2 { font-size: 20px; margin-bottom: 14px; }
 .sitemap-group ul { display: flex; flex-wrap: wrap; gap: 10px 28px; justify-content: center; }

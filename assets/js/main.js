@@ -49,9 +49,15 @@
 })();
 
 
+/* 首页唯一化：/index.html 统一指向站点根地址。
+   静态托管无法配置服务端 301，线上使用客户端跳转；本地预览仅改写地址栏。 */
 (function () {
-  if (location.pathname.replace(/\/$/, '') .endsWith('/index.html')) {
-    var clean = location.pathname.replace(/index\.html$/, '');
+  var path = location.pathname;
+  if (!/\/index\.html$/.test(path)) return;
+  var clean = path.replace(/index\.html$/, '') || '/';
+  if (location.protocol === 'http:' || location.protocol === 'https:') {
+    location.replace(location.origin + clean + location.search + location.hash);
+  } else if (location.protocol !== 'file:') {
     history.replaceState(null, '', clean + location.search + location.hash);
   }
 })();
