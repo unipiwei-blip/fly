@@ -10,7 +10,7 @@
 
 ## 语言版本
 
-- zh-CN：简体中文，站点根目录，https://fly.baydea.com/ ，共 55 个公开页面（另有 404 页不参与索引）。
+- zh-CN：简体中文，站点根目录，https://fly.baydea.com/ ，共 85 个公开页面（另有 404 页不参与索引）。
 - x-default：与 zh-CN 相同，作为未指定语言时的默认版本。
 
 ## 核心页面导航（附一句话价值）
@@ -43,6 +43,36 @@
 
 ## 资讯文章（按时间倒序）
 
+- [陈标新出席第三届产教融合与科教融汇论坛](https://fly.baydea.com/wechat-833.html) — 2026-11-27，公众号历史图文整理。
+- [大湾区数字经济产业学院揭牌](https://fly.baydea.com/wechat-825.html) — 2026-11-13，公众号历史图文整理。
+- [南博集团三校赴深圳产教融合基地调研](https://fly.baydea.com/wechat-819.html) — 2026-10-29，公众号历史图文整理。
+- [长沙举办产教融合发展大会](https://fly.baydea.com/wechat-817.html) — 2026-10-28，公众号历史图文整理。
+- [两大共同体走进广酒学院：入学即入行](https://fly.baydea.com/wechat-802.html) — 2026-09-23，公众号历史图文整理。
+- [中德职业教育产教融合交流活动举行](https://fly.baydea.com/wechat-798.html) — 2026-09-20，公众号历史图文整理。
+- [走进华科尔：对话全球无人机五十强](https://fly.baydea.com/wechat-788.html) — 2026-09-05，公众号历史图文整理。
+- [推进产教融合走深走实：电视台回访](https://fly.baydea.com/wechat-773.html) — 2026-08-11，公众号历史图文整理。
+- [低空经济产业发展与专业集群建设研讨会报名](https://fly.baydea.com/wechat-772.html) — 2026-08-10，公众号历史图文整理。
+- [电视台来访：共探产教融合新赛道](https://fly.baydea.com/wechat-767.html) — 2026-07-24，公众号历史图文整理。
+- [AI大咖到访：共议产教融合新路径](https://fly.baydea.com/wechat-703.html) — 2026-03-02，公众号历史图文整理。
+- [2025产教融合创新发展峰会在东莞举行](https://fly.baydea.com/wechat-496.html) — 2025-08-08，公众号历史图文整理。
+- [成都艺术职业大学到访共商人才培养](https://fly.baydea.com/wechat-542.html) — 2025-07-24，公众号历史图文整理。
+- [大连理工大学城市学院加入大湾区产教联盟](https://fly.baydea.com/wechat-531.html) — 2025-07-10，公众号历史图文整理。
+- [“人工智能+制造”行动与人才培养再定义](https://fly.baydea.com/wechat-529.html) — 2025-07-09，公众号历史图文整理。
+- [教育部：围绕低空经济等方向开设微专业](https://fly.baydea.com/wechat-525.html) — 2025-07-07，公众号历史图文整理。
+- [陈标新理事长走访大连科技学院](https://fly.baydea.com/wechat-514.html) — 2025-06-30，公众号历史图文整理。
+- [订单式协同培养：11.5万项校企合作的启示](https://fly.baydea.com/wechat-511.html) — 2025-06-27，公众号历史图文整理。
+- [产教融合共同体启航：构建空天一体人才生态](https://fly.baydea.com/wechat-494.html) — 2025-05-26，公众号历史图文整理。
+- [双区联动打造低空经济人才培养高地](https://fly.baydea.com/wechat-481.html) — 2025-03-11，公众号历史图文整理。
+- [走访广州人工智能教育标杆企业飞瑞敖](https://fly.baydea.com/wechat-480.html) — 2025-03-04，公众号历史图文整理。
+- [产教融合协同育人研讨会专家报告](https://fly.baydea.com/wechat-470.html) — 2024-12-27，公众号历史图文整理。
+- [共同体走进广东云间科技有限公司](https://fly.baydea.com/wechat-469.html) — 2024-12-25，公众号历史图文整理。
+- [产教融合与校企合作研究分会学术研讨会](https://fly.baydea.com/wechat-466.html) — 2024-12-19，公众号历史图文整理。
+- [赴中教畅享广东分公司走访调研](https://fly.baydea.com/wechat-456.html) — 2024-11-21，公众号历史图文整理。
+- [共同体走访广东科技学院](https://fly.baydea.com/wechat-447.html) — 2024-09-27，公众号历史图文整理。
+- [走访厦门高科技企业深化校企合作](https://fly.baydea.com/wechat-445.html) — 2024-09-14，公众号历史图文整理。
+- [走访深圳国腾安职业教育科技公司](https://fly.baydea.com/wechat-439.html) — 2024-08-17，公众号历史图文整理。
+- [河北东方学院到访共同体理事长单位](https://fly.baydea.com/wechat-435.html) — 2024-07-14，公众号历史图文整理。
+- [产教融合赋能专业建设高质量发展座谈会](https://fly.baydea.com/wechat-434.html) — 2024-07-14，公众号历史图文整理。
 - [低空经济产教融合：双师型师资建设的三条通道](https://fly.baydea.com/article-faculty-development.html) — 2026-12-04，结合民航局与研讨会公开数据，解析双师型师资的企业实践、课程转化与评价支点三条通道。
 - [产业学院怎样避免重挂牌轻运营：低空经济产教融合的共建机制](https://fly.baydea.com/article-college-operation.html) — 2026-12-04，结合共同体公开成员规模与校企共建案例，拆解产业学院的治理结构、项目载体与评价闭环。
 - [低空经济进入标准竞争期：专业建设如何抓住窗口](https://fly.baydea.com/industry-standard-window.html) — 2026-11-28，低空经济专业建设正处3—5年窗口期，教学标准、课程教材、实训条件与评价体系仍待完善。本文
