@@ -680,4 +680,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://fly.baydea.com/article-micro-major.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-micro-major.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-micro-major.html"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-course-material.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-course-material.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-course-material.html"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
