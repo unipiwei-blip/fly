@@ -14,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/achievement.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/article-aerospace-2026.html</loc>
@@ -52,6 +52,14 @@
     <loc>https://fly.baydea.com/article-council-2024.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-council-2024.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-council-2024.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-course-material.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-course-material.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-course-material.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -97,6 +105,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://fly.baydea.com/article-ip-ownership.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-ip-ownership.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-ip-ownership.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-license-course.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-license-course.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-license-course.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://fly.baydea.com/article-macao-2026.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-macao-2026.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-macao-2026.html"/>
@@ -124,6 +148,14 @@
     <loc>https://fly.baydea.com/article-meituan-2026.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-meituan-2026.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-meituan-2026.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/article-micro-major.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-micro-major.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-micro-major.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -166,7 +198,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/construction.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/contact.html</loc>
@@ -174,7 +206,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/contact.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/cooperation.html</loc>
@@ -182,7 +214,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/cooperation.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/course.html</loc>
@@ -190,7 +222,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/course.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/enterprise.html</loc>
@@ -198,7 +230,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/enterprise.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/gallery.html</loc>
@@ -206,7 +238,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/gallery.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/history.html</loc>
@@ -214,14 +246,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/history.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/"/>
     <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
@@ -342,7 +374,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/international-education.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/join.html</loc>
@@ -350,7 +382,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/join.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/major.html</loc>
@@ -358,7 +390,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/major.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/media.html</loc>
@@ -366,7 +398,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/media.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/members.html</loc>
@@ -374,7 +406,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/members.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/news.html</loc>
@@ -390,7 +422,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/notice.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/organization.html</loc>
@@ -398,7 +430,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/organization.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/sitemap.html</loc>
@@ -406,7 +438,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/sitemap.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/standard.html</loc>
@@ -414,7 +446,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/standard.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/teacher.html</loc>
@@ -422,7 +454,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/teacher.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/training.html</loc>
@@ -430,7 +462,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/training.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/visit.html</loc>
@@ -438,7 +470,127 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/visit.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-166.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-166.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-166.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-191.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-191.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-191.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-21.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-21.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-21.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-23.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-23.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-23.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-24.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-24.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-24.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-252.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-252.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-252.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-257.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-257.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-257.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-263.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-263.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-263.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-264.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-264.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-264.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-312.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-312.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-312.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-361.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-361.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-361.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-416.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-416.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-416.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-417.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-417.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-417.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-419.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-419.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-419.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-423.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-423.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-423.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://fly.baydea.com/wechat-434.html</loc>
@@ -476,6 +628,14 @@
     <loc>https://fly.baydea.com/wechat-447.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-447.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-447.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-448.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-448.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-448.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -529,6 +689,14 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://fly.baydea.com/wechat-492.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-492.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-492.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://fly.baydea.com/wechat-494.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-494.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-494.html"/>
@@ -561,6 +729,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://fly.baydea.com/wechat-518.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-518.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-518.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-521.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-521.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-521.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://fly.baydea.com/wechat-525.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-525.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-525.html"/>
@@ -585,9 +769,33 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://fly.baydea.com/wechat-537.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-537.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-537.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-538.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-538.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-538.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://fly.baydea.com/wechat-542.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-542.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-542.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-617.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-617.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-617.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -625,6 +833,30 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://fly.baydea.com/wechat-778.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-778.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-778.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-784.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-784.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-784.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-787.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-787.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-787.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://fly.baydea.com/wechat-788.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-788.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-788.html"/>
@@ -633,9 +865,25 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://fly.baydea.com/wechat-790.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-790.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-790.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://fly.baydea.com/wechat-798.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-798.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-798.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-799.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-799.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-799.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -673,41 +921,33 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://fly.baydea.com/wechat-826.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-826.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-826.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-828.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-828.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-828.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://fly.baydea.com/wechat-832.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-832.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-832.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://fly.baydea.com/wechat-833.html</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/wechat-833.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/wechat-833.html"/>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fly.baydea.com/article-micro-major.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-micro-major.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-micro-major.html"/>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fly.baydea.com/article-course-material.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-course-material.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-course-material.html"/>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fly.baydea.com/article-license-course.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-license-course.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-license-course.html"/>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://fly.baydea.com/article-ip-ownership.html</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://fly.baydea.com/article-ip-ownership.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fly.baydea.com/article-ip-ownership.html"/>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
